@@ -6,8 +6,6 @@
 
 ## Overview
 
-![Method overview](Falcon-Perception/assets/main.png)
-
 ProC‑Falcon is an extension of our previous ProC-SAM3 work, adapting the successful prompt-calibration approach to the Falcon-Perception framework for open-vocabulary semantic segmentation in remote sensing images. While ProC-SAM3 leveraged SAM 3 and Qwen-VL for multimodal understanding, ProC‑Falcon adapts the same core principles to the Falcon-Perception model architecture. Our approach addresses key challenges in remote sensing OVSS: (1) insufficient semantic coverage of single class-name prompts; (2) redundant online text encoding when using multiple prompts; and (3) propagation of noisy activations from multiple prompt responses. To address these issues, we propose ProC‑Falcon with: (1) an offline prompt pool constructed via a two-level convergence pipeline; (2) cached text embeddings to eliminate repeated encoding; and (3) Presence-Guided Residual Fusion (PGRF) to gate unreliable responses. Experiments demonstrate strong performance across multiple remote sensing datasets.
 
 ## Key Features
@@ -57,11 +55,10 @@ Overall metrics:
    ```
 
 2. **Set up the environment**  
-   Follow the official [Falcon-Perception installation guide](https://github.com/facebookresearch/Falcon-Perception) to prepare the environment.
+   Follow the official [Falcon-Perception installation guide](https://github.com/tiiuae/Falcon-Perception) to prepare the environment.
 
 3. **Download required models**  
-   - [Qwen3‑VL‑8B‑Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)  
-   - [Falcon-Perception checkpoint](https://huggingface.co/path/to/falcon-perception-model) (replace with actual path)
+   - [Falcon-Perception checkpoint](https://huggingface.co/datasets/tiiuae/PBench) 
 
 4. **Configure paths**  
    Update the model paths in [config.py](config.py) to point to your local checkpoints.
@@ -120,24 +117,3 @@ ProC-Falcon/
 ├── README.md                   # This file
 └── ...
 ```
-
-## Citation
-
-If you use ProC‑Falcon in your research, please cite the original ProC-SAM3 paper:
-
-```
-@article{song2024proc,
-  title={ProC-SAM3: Prompt-Calibrated SAM 3 for Open-Vocabulary Remote Sensing Semantic Segmentation},
-  author={Song, Yanghui et al.},
-  journal={arXiv preprint arXiv:...},
-  year={2024}
-}
-```
-
-## Acknowledgments
-
-This work builds upon our previous ProC-SAM3 approach and adapts its prompt-calibration methodology to the Falcon-Perception framework. We thank the authors of Falcon-Perception for their excellent open-source contributions.
-
-## License
-
-This project is released under the [MIT license](LICENSE).
