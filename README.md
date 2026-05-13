@@ -1,19 +1,14 @@
-# ProC‑Falcon: Prompt‑Calibrated Falcon for Open‑Vocabulary Remote Sensing Semantic Segmentation
+# RS‑Falcon: Prompt‑Calibrated Falcon for Open‑Vocabulary Remote Sensing Semantic Segmentation
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/pytorch-%3E%3D2.2-orange.svg)](https://pytorch.org/)
 
-## Overview
-
-ProC‑Falcon is an extension of our previous ProC-SAM3 work, adapting the successful prompt-calibration approach to the Falcon-Perception framework for open-vocabulary semantic segmentation in remote sensing images. While ProC-SAM3 leveraged SAM 3 and Qwen-VL for multimodal understanding, ProC‑Falcon adapts the same core principles to the Falcon-Perception model architecture. Our approach addresses key challenges in remote sensing OVSS: (1) insufficient semantic coverage of single class-name prompts; (2) redundant online text encoding when using multiple prompts; and (3) propagation of noisy activations from multiple prompt responses. To address these issues, we propose ProC‑Falcon with: (1) an offline prompt pool constructed via a two-level convergence pipeline; (2) cached text embeddings to eliminate repeated encoding; and (3) Presence-Guided Residual Fusion (PGRF) to gate unreliable responses. Experiments demonstrate strong performance across multiple remote sensing datasets.
 
 ## Key Features
 
 - **Multimodal prompting** – text + optional visual prompts  
-- **Robust fusion** of multiple prompt expansions  
 - **Training‑free** – works off‑the‑shelf with Falcon-Perception  
-- **High accuracy** – achieves competitive performance across multiple datasets  
 
 ## Datasets
 
